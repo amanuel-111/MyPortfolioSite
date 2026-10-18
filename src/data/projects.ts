@@ -15,23 +15,6 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: '1',
-    title: 'AI Study Coach',
-    category: 'AI & Web',
-    subtitle: 'Practical Full-Stack Project',
-    description: 'Developed as a practical project: an interactive study platform that assists students with chat-based topic assistance, study planning, and learning resources.',
-    detailedOverview: 'Developed as a practical project to explore web development and API integration. Implemented interactive study chat for topic assistance, personalized study tracking, and automated summaries using React, Node.js, and API services.',
-    imageUrl: '/images/ai-study-coach.webp',
-    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'OpenAI API', 'Framer Motion', 'Node.js'],
-    features: [
-      'Interactive study chat for topic assistance',
-      'Personalized study plans & progress tracking',
-      'Educational resource recommendations',
-      'Adaptive learning schedule & topic summaries'
-    ],
-    codeLink: 'https://github.com/amanuel-111/AI-Study-Coach',
-  },
-  {
-    id: '2',
     title: 'Cargo Management System',
     category: 'Logistics',
     subtitle: 'Practical Full-Stack Project',
@@ -46,6 +29,23 @@ export const projects: Project[] = [
       'Role-based user and administrative access'
     ],
     codeLink: 'https://github.com/amanuel-111/Cargo-Management-System',
+  },
+  {
+    id: '2',
+    title: 'AI Study Coach',
+    category: 'AI & Web',
+    subtitle: 'Practical Full-Stack Project',
+    description: 'Developed as a practical project: an interactive study platform that assists students with chat-based topic assistance, study planning, and learning resources.',
+    detailedOverview: 'Developed as a practical project to explore web development and API integration. Implemented interactive study chat for topic assistance, personalized study tracking, and automated summaries using React, Node.js, and API services.',
+    imageUrl: '/images/ai-study-coach.webp',
+    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'OpenAI API', 'Framer Motion', 'Node.js'],
+    features: [
+      'Interactive study chat for topic assistance',
+      'Personalized study plans & progress tracking',
+      'Educational resource recommendations',
+      'Adaptive learning schedule & topic summaries'
+    ],
+    codeLink: 'https://github.com/amanuel-111/AI-Study-Coach',
   },
   {
     id: '3',
