@@ -100,7 +100,7 @@ const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => {
               <div className="p-4 bg-slate-800/40 rounded-xl border border-slate-800 flex justify-between items-start">
                 <div>
                   <h4 className="font-bold text-white text-sm">BSc Computer Science</h4>
-                  <p className="text-xs text-cyan-400 font-medium text-justify">Bahir Dar University (2019–2025)</p>
+                  <p className="text-xs text-cyan-400 font-medium text-justify">Bahir Dar University</p>
                 </div>
                 <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded-md">Graduate</span>
               </div>
