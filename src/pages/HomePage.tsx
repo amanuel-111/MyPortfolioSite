@@ -149,7 +149,7 @@ const HomePage: React.FC<HomePageProps> = ({ onOpenResume }) => {
                     </div>
                     <div>
                       <h4 className="text-xs font-bold text-white">BSc Computer Science</h4>
-                      <p className="text-[10px] text-cyan-400 text-justify">Bahir Dar University (2019–2025)</p>
+                      <p className="text-[10px] text-cyan-400 text-justify">Bahir Dar University</p>
                     </div>
                   </div>
                   <CheckCircle2 className="w-4 h-4 text-emerald-400" />
